@@ -59,7 +59,6 @@ app.UseRouting();
 
 
 app.UseDevExpressControls();
-System.Net.ServicePointManager.SecurityProtocol |= System.Net.SecurityProtocolType.Tls12;
 app.MapControllerRoute(
     name: "default",
     pattern: "{controller}/{action=Index}/{id?}");

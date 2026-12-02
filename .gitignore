@@ -309,3 +309,6 @@ __pycache__/
 *.xsd.cs
 
 *.bak
+.npmrc
+package-lock.json
+**/wwwroot/css/ace/
